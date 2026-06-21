@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pokémon Pack Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Pokémon Pack Simulator</h1>
+
+<div class="pack" id="pack">📦</div>
+
+<button id="openBtn">Open Pack</button>
+
+<div id="cards"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<div class="categories">
+  <button onclick="selectCategory('card')">Blind Cards</button>
+  <button onclick="selectCategory('slab')">Blind Slabs</button>
+  <button onclick="selectCategory('pack')">Blind Packs</button>
+  <button onclick="selectCategory('box')">Booster Boxes</button>
+</div>
+
+<h2 id="selectedCategory">Selected: Blind Cards</h2>
